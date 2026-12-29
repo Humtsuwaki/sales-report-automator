@@ -29,7 +29,7 @@
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/sales-report-automator.git
+git clone https://github.com/Humtsuwaki/sales-report-automator.git
 cd sales-report-automator
 ```
 
@@ -50,7 +50,7 @@ python3 -m pip install -r requirements.txt
 Clone the repository:
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/sales-report-automator.git
+git clone https://github.com/Humtsuwaki/sales-report-automator.git
 cd sales-report-automator
 ```
 
